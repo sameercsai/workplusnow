@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorkPlus. Your board, your bankers, your base. One membership.</title>
+<meta name="description" content="WorkPlus is a tech and AI hub in Dallas. Six companies at a time get senior advisors, banking relationships, US and India market entry and a private office. From $1,000 a month. No equity.">
+<meta property="og:title" content="WorkPlus. Your board, your bankers, your base. One membership.">
+<meta property="og:description" content="WorkPlus is a tech and AI hub in Dallas. Six companies at a time get senior advisors, banking relationships, US and India market entry and a private office. From $1,000 a month. No equity.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FAFCFD">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 30 30%27%3E%3Crect width=%2730%27 height=%2730%27 rx=%276%27 fill=%27%23D2360E%27/%3E%3Cpath d=%27M15 8v14M8 15h14%27 stroke=%27%23fff%27 stroke-width=%273.2%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+.root{--ink:#1A1714;--mu:#5E5852;--ln:#E1E6DD;--tint:#EEF2EA;--dk:#1B1815;--eo:cubic-bezier(.23,1,.32,1);--eio:cubic-bezier(.77,0,.175,1)}
+body{margin:0;background:#FAFCFD;color:#1A1714;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+html{scroll-behavior:smooth;scrollbar-color:#C5D1BD #FAFCFD}
+section{scroll-margin-top:76px}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+::selection{background:#FFE600;color:#1A1714}
+input,textarea{caret-color:#D2360E}
+:focus-visible{outline:2px solid #1A1714;outline-offset:3px;border-radius:6px}
+.ondark :focus-visible{outline-color:#FFFFFF}
+.num{font-variant-numeric:tabular-nums}
+.sk{position:absolute;left:16px;top:-80px;z-index:40;padding:12px 18px;border-radius:999px;background:var(--ink);color:#FFFFFF;font-weight:500;text-decoration:none}
+.sk:focus{top:12px}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding-left:clamp(20px,4vw,40px);padding-right:clamp(20px,4vw,40px);box-sizing:border-box}
+.sec>.wrap{padding-top:clamp(80px,9vw,128px);padding-bottom:clamp(80px,9vw,128px)}
+.tint{background:var(--tint)}
+.dk{background:var(--dk);color:#F4F1EC}
+.h2{margin:0;max-width:16ch;font-weight:500;font-size:clamp(36px,4.6vw,64px);line-height:1.02;letter-spacing:-.038em}
+.h3{margin:0;font-weight:500;font-size:clamp(21px,1.8vw,26px);line-height:1.2;letter-spacing:-.015em}
+.ld{margin:0;max-width:46ch;font-size:clamp(18px,1.4vw,20px);line-height:1.5;color:var(--mu)}
+.dk .ld{color:#B9C2B3}
+.mu{color:var(--mu)}
+.sh{display:flex;flex-wrap:wrap;gap:20px 64px;align-items:flex-end;justify-content:space-between;margin-bottom:clamp(44px,4.8vw,72px)}
+.sh .h2{flex:1 1 460px}.sh .ld{flex:0 1 430px}
+
+.ann{background:var(--ink);color:#F4F1EC;font-size:14px}
+.ann .wrap{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:center;align-items:center;min-height:40px;padding-top:6px;padding-bottom:6px;text-align:center}
+.ann i{font-style:normal;display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--yl);margin-right:10px;vertical-align:1px}
+.ann a{color:#FFFFFF;font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;padding:8px 0}
+.hd{position:sticky;top:0;z-index:30;background:#FAFCFD;transition:box-shadow 300ms ease}
+.hd .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;min-height:72px}
+.nvw{display:flex;gap:30px;align-items:center;font-size:16px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid transparent;box-sizing:border-box;font-family:inherit;font-weight:500;font-size:16px;line-height:1;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform 160ms var(--eo),background-color 200ms ease,border-color 200ms ease,color 200ms ease}
+.btn:active{transform:scale(.97)}
+.bp{background:var(--ro);color:#FFFFFF}
+.bs{background:transparent;color:var(--ink);border-color:#C9D2C3}
+.ar{transition:transform 200ms var(--eo)}
+.ul{text-decoration:none;padding:12px 0;background:linear-gradient(currentColor,currentColor) left calc(100% - 8px)/0 1px no-repeat;transition:background-size 220ms var(--eo)}
+.lk{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:500;padding:12px 0;background:linear-gradient(currentColor,currentColor) left calc(100% - 8px)/100% 1px no-repeat}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(40px,5vw,80px);align-items:center;padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(48px,5vw,72px)}
+.h1{margin:0;font-weight:500;font-size:clamp(44px,4.9vw,78px);line-height:.98;letter-spacing:-.045em}
+.h1 .red{color:var(--ro)}
+.lw,.ln{display:block}
+.facts{display:flex;flex-wrap:wrap;gap:0;margin-top:48px;border-top:1px solid var(--ln)}
+.fact{flex:1 1 140px;padding:20px 20px 0 0}
+.fact b{display:block;font-weight:500;font-size:clamp(30px,2.8vw,40px);letter-spacing:-.035em;line-height:1}
+.fact span{display:block;margin-top:8px;color:var(--mu);font-size:15px;line-height:1.35}
+.hub{position:relative;aspect-ratio:1/1;border-radius:32px;background:var(--tint);overflow:hidden}
+.hub>svg{position:absolute;inset:0;width:100%;height:100%}
+.ring{fill:none;stroke:#D3DCCD;stroke-width:1.2;stroke-dasharray:3 7}
+.ring2{fill:#E5EBE1;stroke:none}
+.hl{fill:none;stroke:#AEBBA5;stroke-width:1.4}
+.hp{--dl:4;fill:none;stroke:var(--ro);stroke-width:4;stroke-linecap:round;stroke-dasharray:0 200;opacity:0}
+.core{fill:#FFFFFF;stroke:#D3DCCD}
+.hubc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.hubc span{font-size:15px;font-weight:600;letter-spacing:-.01em}
+.pill{position:absolute;transform:translate(-50%,-50%);padding:9px 14px;border-radius:999px;background:#FFFFFF;font-size:15px;font-weight:500;white-space:nowrap;box-shadow:0 10px 24px -16px rgba(26,23,20,.45),0 0 0 1px rgba(26,23,20,.05)}
+.band{border-radius:32px;overflow:hidden;aspect-ratio:2.6/1;min-height:300px;position:relative;background:var(--sg)}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+
+/* table */
+.tbl{border-radius:24px;background:#FFFFFF;border:1px solid var(--ln);overflow:hidden}
+.rw{display:flex;align-items:center;gap:8px 32px;padding:20px clamp(20px,2.6vw,36px);border-top:1px solid var(--ln)}
+.rw:first-child{border-top:0}
+.c1{flex:5 1 0;font-weight:500;font-size:19px;line-height:1.35}
+.c2{flex:5 1 0;line-height:1.45;color:var(--mu)}
+.c3{flex:0 0 190px;display:flex;align-items:center;gap:10px;font-weight:500;color:var(--ro);align-self:stretch;margin:-20px calc(-1*clamp(20px,2.6vw,36px)) -20px 0;padding:20px clamp(20px,2.6vw,36px);background:#FBF0EA}
+.ck{flex:0 0 20px;width:20px;height:20px;border-radius:50%;background:var(--ro);display:flex;align-items:center;justify-content:center}
+.th{padding-top:14px;padding-bottom:14px}
+.th .c1,.th .c2,.th .c3{font-size:14px;font-weight:600;color:var(--mu)}
+.th .c3{margin-top:-14px;margin-bottom:-14px;padding-top:14px;padding-bottom:14px;color:var(--ro)}
+.tf .c1{font-weight:600}.tf .c2{color:var(--ink);font-weight:500}
+.tf .c3{background:var(--ro);color:#FFFFFF;font-size:19px}
+.ml{display:none}
+
+/* pillars */
+.one{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:stretch}
+.ph{position:relative;overflow:hidden;border-radius:28px;background:var(--sg)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 700ms var(--eo)}
+.onei{flex:5 1 380px;min-height:560px}
+.ol{flex:6 1 440px;display:flex;flex-direction:column;justify-content:center}
+.oi{display:flex;flex-wrap:wrap;gap:8px 32px;padding:30px 0;border-top:1px solid var(--ln)}
+.oi:last-of-type{border-bottom:1px solid var(--ln)}
+.ok{flex:0 0 150px;margin:0;font-weight:500;font-size:clamp(28px,2.6vw,36px);letter-spacing:-.03em;line-height:1.05;color:var(--ro)}
+.oi>div{flex:1 1 260px}
+
+/* for */
+.fg{display:flex;flex-wrap:wrap;gap:20px}
+.fc{flex:1 1 280px;padding:32px;border-radius:24px;background:#FFFFFF;box-sizing:border-box;display:flex;flex-direction:column;gap:56px;justify-content:space-between;min-height:300px}
+.fic{width:48px;height:48px;border-radius:14px;background:var(--tint);display:flex;align-items:center;justify-content:center}
+
+/* board */
+.bgrid{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:center}
+.tbv{flex:7 1 480px;width:100%;max-width:680px;height:auto}
+.tt{fill:#27231F;stroke:rgba(244,241,236,.14)}
+.seat circle{fill:#33302B;stroke:rgba(244,241,236,.35);stroke-width:1.2}
+.seat text{fill:#F4F1EC;font:600 18px 'Instrument Sans',sans-serif;text-anchor:middle}
+.you circle{fill:var(--ro)}
+.you text{fill:#FFFFFF;font:600 17px 'Instrument Sans',sans-serif;text-anchor:middle}
+.lg{flex:5 1 340px;list-style:none;margin:0;padding:0}
+.lg li{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid rgba(244,241,236,.16)}
+.lg b{display:block;font-weight:500;font-size:19px}
+.lg span{color:#B9C2B3;font-size:16px;line-height:1.45}
+.sn2{flex:0 0 30px;height:30px;border-radius:50%;border:1px solid rgba(244,241,236,.4);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#F4F1EC !important}
+.fr{display:flex;flex-wrap:wrap;column-gap:72px;border-top:1px solid rgba(244,241,236,.18)}
+.fi2{flex:1 1 420px;display:flex;flex-direction:column;gap:10px;padding:30px 0 28px;border-bottom:1px solid rgba(244,241,236,.18)}
+.fn{margin:0;font-weight:500;font-size:clamp(28px,2.8vw,40px);letter-spacing:-.03em;line-height:1.05;color:#FFFFFF}
+
+/* route */
+.route{position:relative;margin:0 0 clamp(32px,4vw,56px)}
+.route svg{display:block;width:100%;height:auto}
+.rb{fill:none;stroke:#D3DCCD;stroke-width:2;stroke-dasharray:1.2 1.6}
+.rd{fill:none;stroke:var(--ink);stroke-width:2}
+.rp{--dl:.4;fill:none;stroke:var(--ro);stroke-width:14;stroke-linecap:round;stroke-dasharray:0 200;opacity:0}
+.pin{fill:var(--ro);stroke:#FAFCFD;stroke-width:5}
+.rl{position:absolute;top:calc(80% + 14px);transform:translateX(-50%);font-weight:500;font-size:clamp(18px,1.8vw,24px);letter-spacing:-.02em}
+.mk{flex:1 1 420px;padding:40px 40px 24px;border-radius:24px;box-sizing:border-box}
+.mk .r{display:flex;gap:24px;padding:16px 0;border-top:1px solid rgba(26,23,20,.15)}
+.mk dt{flex:0 0 52px;font-weight:600}
+.mk dd{margin:0}
+
+/* timeline */
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.tl::before{content:"";position:absolute;left:10px;right:0;top:10px;height:2px;background:#D3DCCD}
+.tlf{position:absolute;left:10px;right:0;top:10px;height:2px;background:var(--ro);transform-origin:left center}
+.tn{position:relative;padding-top:48px}
+.tn::before{content:"";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:#FAFCFD;border:2px solid var(--ro);box-sizing:border-box}
+.tn.end::before{background:var(--ro)}
+.tw{display:block;font-size:14px;font-weight:600;color:var(--ro);margin-bottom:10px}
+.hold{list-style:none;margin:14px 0 0;padding:0}
+.hold li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;line-height:1.4;font-size:16px}
+.hold li::before{content:"";flex:0 0 7px;height:7px;border-radius:50%;background:var(--ro);margin-top:8px}
+
+/* cost */
+.cv{padding:clamp(28px,3.4vw,48px);border-radius:28px;background:var(--tint)}
+.crow{display:grid;grid-template-columns:200px 1fr 110px;gap:16px 24px;align-items:center;padding:18px 0}
+.crow+.crow{border-top:1px solid #D3DCCD}
+.track{display:flex;height:48px;border-radius:12px;overflow:hidden;background:transparent}
+.seg{display:flex;align-items:center;padding:0 14px;font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;box-sizing:border-box}
+.tot{font-weight:500;font-size:clamp(24px,2.2vw,30px);letter-spacing:-.03em;text-align:right}
+.axis{display:grid;grid-template-columns:200px 1fr 110px;gap:24px;margin-top:8px;font-size:13px;color:var(--mu)}
+.ticks{position:relative;height:18px}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.res{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:baseline;margin-top:clamp(28px,3vw,40px)}
+.bigr{font-weight:500;font-size:clamp(56px,6vw,96px);letter-spacing:-.05em;line-height:.9;color:var(--ro)}
+
+/* office */
+.spx{position:relative}
+.spc{position:absolute;right:28px;bottom:28px;width:min(440px,42%);padding:32px;border-radius:22px;background:#FFFFFF;box-sizing:border-box;box-shadow:0 30px 60px -32px rgba(26,23,20,.5)}
+.inc{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--ln)}
+
+/* apply */
+.ap{display:flex;flex-wrap:wrap;gap:48px 72px;align-items:center;padding:clamp(40px,5vw,72px);border-radius:32px;background:var(--ro);color:#FFFFFF;box-sizing:border-box}
+.fi{width:100%;min-height:50px;box-sizing:border-box;padding:12px 16px;border:1px solid #C9D2C3;border-radius:12px;background:#FFFFFF;font:inherit;font-size:16px;color:var(--ink);transition:border-color 200ms ease}
+.fi:focus{outline:2px solid var(--ro);outline-offset:1px;border-color:transparent}
+.lb{display:block;margin-bottom:8px;font-size:15px;font-weight:500}
+
+.ft{overflow:hidden}
+.wm{display:flex;align-items:center;gap:.06em;margin:0;font-weight:600;font-size:clamp(88px,20vw,300px);line-height:.8;letter-spacing:-.05em;color:#E4EAE0;user-select:none;padding-bottom:.04em}
+.wm svg{width:.72em;height:.72em}
+.wm rect{fill:#E4EAE0 !important}
+
+.mm{display:none}
+.mm summary{list-style:none;display:flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #C9D2C3;border-radius:999px;cursor:pointer;font-weight:500}
+.mm summary::-webkit-details-marker{display:none}
+.mm[open] summary{position:relative;z-index:32;background:#FFFFFF}
+.mc1{display:none}.mm[open] .mo1{display:none}.mm[open] .mc1{display:inline}
+.mmp{position:fixed;inset:0;z-index:31;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:96px clamp(20px,6vw,40px) 40px;background:#FAFCFD}
+.mmp a{font-size:30px;font-weight:500;letter-spacing:-.02em;text-decoration:none;padding:11px 0;border-bottom:1px solid var(--ln)}
+
+@media (hover:hover) and (pointer:fine){
+.ul:hover{background-size:100% 1px}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:scale(.97)}
+.btn:hover .ar,.lk:hover .ar{transform:translateX(3px)}
+.bp:hover{background:#B82E0B}
+.bs:hover{border-color:var(--ink)}
+.ph:hover img,.band:hover img{transform:scale(1.02)}
+.band img{transition:transform 700ms var(--eo)}
+.fc{transition:transform 300ms var(--eo),box-shadow 300ms var(--eo)}
+.fc:hover{transform:translateY(-2px);box-shadow:0 22px 40px -30px rgba(26,23,20,.45)}
+}
+
+@media (prefers-reduced-motion:no-preference){
+@keyframes lift{from{transform:translateY(104%)}to{transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes pin{from{opacity:0;transform:translate(-50%,-50%) scale(.92)}to{opacity:1;transform:translate(-50%,-50%)}}
+@keyframes core{from{opacity:0;transform:translate(-50%,-50%) scale(.9)}to{opacity:1;transform:translate(-50%,-50%)}}
+@keyframes pulse{0%{stroke-dasharray:var(--dl) 200;stroke-dashoffset:var(--dl);opacity:0}8%{opacity:1}92%{opacity:1}100%{stroke-dasharray:var(--dl) 200;stroke-dashoffset:-100;opacity:0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.lw{overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+.ln{animation:lift 1000ms var(--eo) 120ms both}
+.l2{animation-delay:190ms}
+.e1{animation:rise 800ms var(--eo) 420ms both}
+.e2{animation:rise 800ms var(--eo) 520ms both}
+.e3{animation:rise 800ms var(--eo) 620ms both}
+.hub .hl{stroke-dasharray:100;animation:draw 900ms var(--eo) both;animation-delay:calc(500ms + var(--i)*70ms)}
+.hub .ring{animation:fade 900ms ease 300ms both}
+.hub .pill{animation:pin 600ms var(--eo) both;animation-delay:calc(700ms + var(--i)*70ms)}
+.hubc{animation:core 700ms var(--eo) 350ms both}
+.hub .hp{animation:pulse 1400ms var(--eio) 3 both;animation-delay:calc(1700ms + var(--i)*180ms)}
+.js .mo .c3[style] .ck{transform:scale(.5);opacity:0;transition:transform 420ms var(--eo),opacity 220ms ease;transition-delay:calc(var(--i)*110ms + 150ms)}
+.js .mo .c3[style] span:last-child{opacity:0;transition:opacity 300ms ease;transition-delay:calc(var(--i)*110ms + 220ms)}
+.js .mo.on .c3[style] .ck,.js .mo.on .c3[style] span:last-child{transform:none;opacity:1}
+.js .mo .tf .c3{clip-path:inset(0 100% 0 0);transition:clip-path 700ms var(--eio) 1000ms}
+.js .mo.on .tf .c3{clip-path:inset(0 0 0 0)}
+.js .mo .seat,.js .mo .you{opacity:0;transform:scale(.9);transform-box:fill-box;transform-origin:center;transition:opacity 400ms ease,transform 500ms var(--eo);transition-delay:calc(var(--i)*110ms + 200ms)}
+.js .mo .you{transition-delay:1000ms}
+.js .mo.on .seat,.js .mo.on .you{opacity:1;transform:none}
+.js .mo .lg li{opacity:0;transform:translateY(8px);transition:opacity 400ms ease,transform 500ms var(--eo);transition-delay:calc(var(--i)*110ms + 250ms)}
+.js .mo.on .lg li{opacity:1;transform:none}
+.js .mo .rd{stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1400ms var(--eio) 200ms}
+.js .mo.on .rd{stroke-dashoffset:0}
+.js .mo.on .rp{animation:pulse 1800ms var(--eio) 3 both;animation-delay:1600ms}
+.js .mo.on .rp2{animation-delay:2500ms}
+.js .mo .tlf{transform:scaleX(0);transition:transform 1600ms var(--eio) 200ms}
+.js .mo.on .tlf{transform:none}
+.js .mo .tn{opacity:0;transform:translateY(10px);transition:opacity 500ms ease,transform 600ms var(--eo);transition-delay:calc(var(--i)*380ms + 250ms)}
+.js .mo.on .tn{opacity:1;transform:none}
+.js .mo .seg{clip-path:inset(0 100% 0 0);transition:clip-path 900ms var(--eo);transition-delay:calc(var(--i)*260ms + 150ms)}
+.js .mo.on .seg{clip-path:inset(0 0 0 0)}
+.mm[open] .mmp{transition:opacity 250ms var(--eo),transform 250ms var(--eo)}
+@starting-style{.mm[open] .mmp{opacity:0;transform:translateY(-8px)}}
+}
+@media (prefers-reduced-motion:reduce){.hp,.rp{display:none}.mm[open] .mmp{transition:opacity 200ms ease}@starting-style{.mm[open] .mmp{opacity:0}}}
+
+@media (max-width:1000px){.hero{grid-template-columns:1fr}.hub{max-width:640px;width:100%;margin:0 auto}}
+@media (max-width:900px){.spc{position:relative;right:auto;bottom:auto;width:auto;margin:-56px 16px 0}}
+@media (max-width:860px){.nvw .nv{display:none}.mm{display:block}.onei{min-height:380px}
+.tl{grid-template-columns:1fr;gap:0}.tl::before{left:10px;right:auto;top:0;bottom:0;width:2px;height:auto}.tlf{left:10px;right:auto;top:0;bottom:0;width:2px;height:auto;transform-origin:center top}.tn{padding:0 0 36px 48px}
+.js .mo .tlf{transform:scaleY(0)}}
+@media (max-width:760px){.th{display:none}.rw{flex-wrap:wrap;gap:6px 16px}.c1,.c2{flex:1 1 100%}.c3{flex:1 1 100%;margin:8px calc(-1*clamp(20px,2.6vw,36px)) -20px;padding:12px clamp(20px,2.6vw,36px)}.ml{display:inline;font-weight:500;color:var(--ink)}.rw:nth-child(2){border-top:0}
+.crow,.axis{grid-template-columns:1fr auto}.crow .track{grid-column:1 / -1;grid-row:2}.axis>span:first-child,.axis>span:last-child{display:none}.axis{grid-template-columns:1fr}.seg .sl{display:none}}
+@media (max-width:560px){.pill{font-size:12px;padding:6px 9px}.bigr{font-size:56px}.cta .btn,.hb .btn{width:100%}.hd .bp{display:none}.ap{border-radius:24px}.rl{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="root" style="--ro:#D2360E;--yl:#FFE600;--sg:#C5D1BD;width:100%;box-sizing:border-box;overflow-x:clip;background:#FAFCFD;font-family:'Instrument Sans',system-ui,sans-serif;color:#1A1714;font-size:18px;line-height:1.55">
+<a class="sk" href="#main">Skip to content</a>
+<div class="ann"><div class="wrap"><span><i aria-hidden="true"></i>Founding memberships are open in Dallas. Six places.</span><a href="#apply">Apply for a place</a></div></div>
+<header class="hd">
+<div class="wrap">
+<a href="#top" aria-label="WorkPlus home" style="display:flex;align-items:center;gap:7px;min-height:44px;text-decoration:none"><span style="font-weight:600;font-size:21px;letter-spacing:.01em;line-height:1">WORK</span><svg width="21" height="21" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="6" style="fill:var(--ro)"/><path d="M15 8v14M8 15h14" stroke="#FFFFFF" stroke-width="3.2" fill="none"/></svg></a>
+<nav class="nvw" aria-label="Main"><a class="ul nv" href="#membership">The membership</a><a class="ul nv" href="#board">The board</a><a class="ul nv" href="#markets">US and India</a><a class="ul nv" href="#cost">The cost</a>
+<a class="btn bp" href="#apply" style="min-height:44px;padding:0 20px">Apply</a>
+<details class="mm"><summary aria-label="Menu"><span class="mo1">Menu</span><span class="mc1">Close</span></summary><div class="mmp"><a href="#pieces">Why one place</a><a href="#membership">The membership</a><a href="#for">Who it is for</a><a href="#board">The board</a><a href="#markets">US and India</a><a href="#year">The year</a><a href="#cost">The cost</a><a href="#office">The office</a><a href="#apply">Apply</a></div></details>
+</nav>
+</div>
+</header>
+<main id="main">
+
+<section id="top">
+<div class="wrap hero">
+<div>
+<h1 class="h1"><span class="lw"><span class="ln">Your board, your bankers, your base.</span></span><span class="lw"><span class="ln l2 red">One membership.</span></span></h1>
+<p class="ld e1" style="margin-top:28px;max-width:44ch;color:#47423D">WorkPlus is a tech and AI hub in Dallas. We take six companies at a time and give each one senior advisors, banking relationships, a way into the US or India, and a private office.</p>
+<div class="hb e2" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:36px">
+<a class="btn bp" href="#apply">Apply for a place <svg class="ar" width="15" height="11" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 7h15M9.5 1.5 15 7l-5.5 5.5" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></a>
+<a class="btn bs" href="#membership">See the membership</a>
+</div>
+<div class="facts e3">
+<div class="fact"><b class="num">6</b><span>companies at a time, by application</span></div>
+<div class="fact"><b class="num">$1,000</b><span>a month to start, all included</span></div>
+<div class="fact"><b class="num">0%</b><span>equity taken from your company</span></div>
+</div>
+</div>
+<div class="hub" role="img" aria-label="WorkPlus at the center, connected to advisors, bankers, investors, M&amp;A, go-to-market, finance, US and India entry, and your office"><svg viewBox="0 0 600 600" aria-hidden="true"><circle class="ring" cx="300" cy="300" r="212"/><circle class="ring2" cx="300" cy="300" r="128"/><path class="hl" style="--i:0" d="M300.0 88.0L300 300" pathLength="100"/><path class="hl" style="--i:1" d="M449.9 150.1L300 300" pathLength="100"/><path class="hl" style="--i:2" d="M512.0 300.0L300 300" pathLength="100"/><path class="hl" style="--i:3" d="M449.9 449.9L300 300" pathLength="100"/><path class="hl" style="--i:4" d="M300.0 512.0L300 300" pathLength="100"/><path class="hl" style="--i:5" d="M150.1 449.9L300 300" pathLength="100"/><path class="hl" style="--i:6" d="M88.0 300.0L300 300" pathLength="100"/><path class="hl" style="--i:7" d="M150.1 150.1L300 300" pathLength="100"/><path class="hp" style="--i:0" d="M300.0 88.0L300 300" pathLength="100"/><path class="hp" style="--i:1" d="M449.9 150.1L300 300" pathLength="100"/><path class="hp" style="--i:2" d="M512.0 300.0L300 300" pathLength="100"/><path class="hp" style="--i:3" d="M449.9 449.9L300 300" pathLength="100"/><path class="hp" style="--i:4" d="M300.0 512.0L300 300" pathLength="100"/><path class="hp" style="--i:5" d="M150.1 449.9L300 300" pathLength="100"/><path class="hp" style="--i:6" d="M88.0 300.0L300 300" pathLength="100"/><path class="hp" style="--i:7" d="M150.1 150.1L300 300" pathLength="100"/><circle class="core" cx="300" cy="300" r="74"/></svg><div class="hubc"><svg width="34" height="34" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="6" style="fill:var(--ro)"/><path d="M15 8v14M8 15h14" stroke="#FFFFFF" stroke-width="3.2" fill="none"/></svg><span>WorkPlus</span></div><span class="pill" style="--i:0;left:50.00%;top:14.67%">Advisors</span><span class="pill" style="--i:1;left:74.98%;top:25.02%">Bankers</span><span class="pill" style="--i:2;left:85.33%;top:50.00%">Investors</span><span class="pill" style="--i:3;left:74.98%;top:74.98%">M&amp;A</span><span class="pill" style="--i:4;left:50.00%;top:85.33%">Go-to-market</span><span class="pill" style="--i:5;left:25.02%;top:74.98%">Finance</span><span class="pill" style="--i:6;left:14.67%;top:50.00%">US and India</span><span class="pill" style="--i:7;left:25.02%;top:25.02%">Your office</span></div>
+</div>
+<div class="wrap" style="padding-bottom:8px"><div class="band"><img src="lounge.jpg" alt="The WorkPlus lounge in Dallas at sunset, with tall windows onto the skyline"></div></div>
+</section>
+
+<section id="pieces" class="sec mo">
+<div class="wrap">
+<div class="sh"><h2 class="h2">Most founders buy help in pieces.</h2><p class="ld">An advisor here, a banker there, a consultant for the new market, a lease for the office. Each one starts from zero, bills on its own and never talks to the others.</p></div>
+<div class="tbl" role="table" aria-label="What a growing company needs, bought in pieces and at WorkPlus">
+<div class="rw th"><div class="c1">What you need</div><div class="c2">Bought in pieces</div><div class="c3">At WorkPlus</div></div>
+<div class="rw"><div class="c1">An advisor who has built and sold a company</div><div class="c2"><span class="ml">Bought in pieces: </span>Found through your network. Paid by the hour.</div><div class="c3" style="--i:0"><span class="ck" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 18 18"><path d="M4 9.4l3.4 3.4L14.5 5.6" stroke="#FFFFFF" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Included</span></div></div>
+<div class="rw"><div class="c1">Operators, CIOs and CTOs in your corner</div><div class="c2"><span class="ml">Bought in pieces: </span>Hard to reach without an introduction.</div><div class="c3" style="--i:1"><span class="ck" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 18 18"><path d="M4 9.4l3.4 3.4L14.5 5.6" stroke="#FFFFFF" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Included</span></div></div>
+<div class="rw"><div class="c1">A banker who knows your numbers</div><div class="c2"><span class="ml">Bought in pieces: </span>A cold start at every bank.</div><div class="c3" style="--i:2"><span class="ck" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 18 18"><path d="M4 9.4l3.4 3.4L14.5 5.6" stroke="#FFFFFF" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Included</span></div></div>
+<div class="rw"><div class="c1">Go-to-market, finance and compliance</div><div class="c2"><span class="ml">Bought in pieces: </span>Three consultants. Three invoices.</div><div class="c3" style="--i:3"><span class="ck" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 18 18"><path d="M4 9.4l3.4 3.4L14.5 5.6" stroke="#FFFFFF" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Included</span></div></div>
+<div class="rw"><div class="c1">Funding and M&amp;A preparation</div><div class="c2"><span class="ml">Bought in pieces: </span>Usually started once an offer arrives.</div><div class="c3" style="--i:4"><span class="ck" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 18 18"><path d="M4 9.4l3.4 3.4L14.5 5.6" stroke="#FFFFFF" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Included</span></div></div>
+<div class="rw"><div class="c1">A way into the US or India</div><div class="c2"><span class="ml">Bought in pieces: </span>A market-entry firm on its own retainer.</div><div class="c3" style="--i:5"><span class="ck" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 18 18"><path d="M4 9.4l3.4 3.4L14.5 5.6" stroke="#FFFFFF" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Included</span></div></div>
+<div class="rw"><div class="c1">An office in Dallas</div><div class="c2"><span class="ml">Bought in pieces: </span>A lease, a broker and a deposit.</div><div class="c3" style="--i:6"><span class="ck" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 18 18"><path d="M4 9.4l3.4 3.4L14.5 5.6" stroke="#FFFFFF" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Included</span></div></div>
+<div class="rw tf"><div class="c1">What it takes</div><div class="c2"><span class="ml">Bought in pieces: </span>Seven searches. Seven relationships.</div><div class="c3">One membership.</div></div>
+</div>
+</div>
+</section>
+
+<section id="membership" class="sec tint">
+<div class="wrap">
+<div class="sh"><h2 class="h2">One membership. Everything connected.</h2><p class="ld">The people advising you are the people opening doors for you, in the building where you work. Nothing gets lost between them.</p></div>
+<div class="one">
+<div class="ph onei"><img src="conference.jpg" alt="The WorkPlus conference room, a long table and chairs with a view of the city" style="object-position:30% 62%"></div>
+<div class="ol">
+<div class="oi"><h3 class="ok">Board</h3><div><p style="margin:0;font-weight:600;font-size:19px">Senior people, every month.</p><p class="mu" style="margin:6px 0 0;max-width:40ch">Operators, Fortune 500 CIOs, CTOs, M&amp;A experts and bankers work on your company for as long as you are a member.</p></div></div>
+<div class="oi"><h3 class="ok">Markets</h3><div><p style="margin:0;font-weight:600;font-size:19px">Room to grow across borders.</p><p class="mu" style="margin:6px 0 0;max-width:40ch">Use Dallas as your US base, or let us plan your entry into India and introduce the partners you need there.</p></div></div>
+<div class="oi"><h3 class="ok">Base</h3><div><p style="margin:0;font-weight:600;font-size:19px">An office that is simply ready.</p><p class="mu" style="margin:6px 0 0;max-width:40ch">A furnished private office with internet, cleaning and utilities included, next to the other companies we chose.</p></div></div>
+<p style="margin:28px 0 0"><a class="lk" href="#apply">Apply for a place <svg class="ar" width="15" height="11" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 7h15M9.5 1.5 15 7l-5.5 5.5" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></a></p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="for" class="sec">
+<div class="wrap">
+<div class="sh"><h2 class="h2">For companies built to become enterprises.</h2><p class="ld">We keep it to six, so we pick companies where senior help changes the outcome.</p></div>
+<div class="fg">
+<div class="fc"><span class="fic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></span><div><h3 class="h3">Tech and AI companies</h3><p class="mu" style="margin:12px 0 0;max-width:36ch">You have early customers and want larger ones. You need judgment from people who have done it, not another desk.</p></div></div>
+<div class="fc"><span class="fic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M6 20V9l6-5 6 5v11M10 20v-5h4v5"/></svg></span><div><h3 class="h3">Companies entering the US</h3><p class="mu" style="margin:12px 0 0;max-width:36ch">Your product works at home. Now you need an American base, a network and the right introductions.</p></div></div>
+<div class="fc"><span class="fic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1714" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><div><h3 class="h3">Companies expanding into India</h3><p class="mu" style="margin:12px 0 0;max-width:36ch">You want India&#39;s market and its engineering talent, without opening an office there first.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="board" class="sec dk ondark mo">
+<div class="wrap">
+<div class="sh"><h2 class="h2">Your board is already seated.</h2><p class="ld">The people a young company usually meets across the table sit on your side of it from day one.</p></div>
+<div class="bgrid">
+<svg class="tbv" viewBox="30 50 580 320" role="img" aria-label="A boardroom table with six board seats and your seat at the head"><rect class="tt" x="130" y="150" width="380" height="120" rx="60"/><g class="seat" style="--i:0"><circle cx="80" cy="210" r="26"/><text x="80" y="216">1</text></g><g class="seat" style="--i:1"><circle cx="210" cy="98" r="26"/><text x="210" y="104">2</text></g><g class="seat" style="--i:2"><circle cx="320" cy="98" r="26"/><text x="320" y="104">3</text></g><g class="seat" style="--i:3"><circle cx="430" cy="98" r="26"/><text x="430" y="104">4</text></g><g class="seat" style="--i:4"><circle cx="265" cy="322" r="26"/><text x="265" y="328">5</text></g><g class="seat" style="--i:5"><circle cx="375" cy="322" r="26"/><text x="375" y="328">6</text></g><g class="you"><circle cx="560" cy="210" r="34"/><text x="560" y="216">You</text></g></svg>
+<ol class="lg"><li style="--i:0"><span class="sn2">1</span><div><b>Operators</b><span>People who have built and run companies around the world.</span></div></li><li style="--i:1"><span class="sn2">2</span><div><b>Fortune 500 CIOs</b><span>The executives who decide what large companies buy.</span></div></li><li style="--i:2"><span class="sn2">3</span><div><b>CTOs</b><span>Technology leaders who have shipped at scale.</span></div></li><li style="--i:3"><span class="sn2">4</span><div><b>M&amp;A experts</b><span>People who know what a buyer will ask, long before one calls.</span></div></li><li style="--i:4"><span class="sn2">5</span><div><b>Senior bankers</b><span>From First Texas Bank and RBFCU.</span></div></li><li style="--i:5"><span class="sn2">6</span><div><b>TurboStart</b><span>A partner on the advisory board.</span></div></li></ol>
+</div>
+<h2 id="lead" class="h2" style="margin:clamp(88px,9vw,128px) 0 clamp(28px,3vw,40px)">Run by founders who have sold companies.</h2>
+<div class="fr">
+<div class="fi2"><h3 class="fn">ShopTrack</h3><p style="margin:0;color:#B9C2B3">Acquired by Google Labs in 2020.</p></div><div class="fi2"><h3 class="fn">MedicoEd</h3><p style="margin:0;color:#B9C2B3">Acquired by PRASHA in 2023.</p></div><div class="fi2"><h3 class="fn">Founder Institute</h3><p style="margin:0;color:#B9C2B3">Mentors early-stage founders.</p></div><div class="fi2"><h3 class="fn">University program</h3><p style="margin:0;color:#B9C2B3">Created a university entrepreneurship program.</p></div>
+</div>
+</div>
+</section>
+
+<section id="markets" class="sec mo">
+<div class="wrap">
+<div class="sh"><h2 class="h2">Open the market you need next.</h2><p class="ld">Most firms help you cross one border. We work in both directions, between the US and India.</p></div>
+<div class="route" role="img" aria-label="A route between Dallas and India, used in both directions"><svg viewBox="0 40 900 200" aria-hidden="true"><path class="rb" d="M110 200 Q450 20 790 200" pathLength="100"/><path class="rd" d="M110 200 Q450 20 790 200" pathLength="100"/><path class="rp" d="M110 200 Q450 20 790 200" pathLength="100"/><path class="rp rp2" d="M790 200 Q450 20 110 200" pathLength="100"/><circle class="pin" cx="110" cy="200" r="11"/><circle class="pin" cx="790" cy="200" r="11"/></svg><span class="rl" style="left:12.2%">Dallas</span><span class="rl" style="left:87.8%">India</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div class="mk" style="background:#F6E7DF"><h3 style="margin:0 0 28px;font-weight:500;font-size:clamp(30px,3vw,42px);letter-spacing:-.035em;line-height:1;color:var(--ro)">Into the US</h3><dl style="margin:0"><div class="r"><dt>Why</dt><dd style="color:var(--mu)">The largest market for software, services and AI, with buyers who want a local partner.</dd></div><div class="r"><dt>How</dt><dd style="color:var(--mu)">Dallas becomes your US base. We set up go-to-market, finance and compliance with you.</dd></div><div class="r"><dt>Gain</dt><dd style="font-weight:500">You arrive with an address, a network and introductions.</dd></div></dl></div>
+<div class="mk" style="background:var(--sg)"><h3 style="margin:0 0 28px;font-weight:500;font-size:clamp(30px,3vw,42px);letter-spacing:-.035em;line-height:1;">Into India</h3><dl style="margin:0"><div class="r"><dt>Why</dt><dd style="color:var(--mu)">A large, fast-growing market with deep engineering talent.</dd></div><div class="r"><dt>How</dt><dd style="color:var(--mu)">Our team runs operations and university partnerships in India. We plan your entry and introduce partners.</dd></div><div class="r"><dt>Gain</dt><dd style="font-weight:500">Local contacts and a talent pipeline, without an India office.</dd></div></dl></div>
+</div>
+</div>
+</section>
+
+<section id="year" class="sec tint mo">
+<div class="wrap">
+<div class="sh"><h2 class="h2">Twelve months. One plan.</h2><p class="ld">No scattered engagements. One plan for the year, worked on by the same team, with something real to show at the end.</p></div>
+<div class="tl"><span class="tlf" aria-hidden="true"></span>
+<div class="tn" style="--i:0"><span class="tw">Before you join</span><h3 class="h3">Apply</h3><p class="mu" style="margin:8px 0 0;font-size:16px;max-width:30ch">Tell us what the company does, where it is going and what is in the way.</p></div>
+<div class="tn" style="--i:1"><span class="tw">At the start</span><h3 class="h3">Plan</h3><p class="mu" style="margin:8px 0 0;font-size:16px;max-width:30ch">We agree the year with you: go-to-market, finance, funding, M&amp;A readiness and markets.</p></div>
+<div class="tn" style="--i:2"><span class="tw">Through the year</span><h3 class="h3">Work</h3><p class="mu" style="margin:8px 0 0;font-size:16px;max-width:30ch">Advisors and bankers come in as the work needs them. Your office is ready on day one.</p></div>
+<div class="tn end" style="--i:3"><span class="tw">At twelve months</span><h3 class="h3">What you hold</h3><p class="mu" style="margin:8px 0 0;font-size:16px;max-width:30ch"></p><ul class="hold"><li>A go-to-market plan</li><li>A financial model investors can read</li><li>Compliance basics in order</li><li>Introductions to banks, investors and operators</li><li>A US or India entry plan, if you need one</li></ul></div>
+</div>
+</div>
+</section>
+
+<section id="cost" class="sec mo">
+<div class="wrap">
+<div class="sh"><h2 class="h2">Bought in pieces, it costs more than double.</h2><p class="ld">Two of the pieces, priced on the open market in Dallas, against one membership. The board, the bankers and market entry are not even counted.</p></div>
+<div class="cv">
+<div class="crow"><span style="font-weight:500">Bought in pieces</span>
+<div class="track"><span class="seg" style="--i:0;width:30.3%;background:#C5D1BD">Office<span class="sl">&nbsp;$915</span></span><span class="seg" style="--i:1;width:69.7%;background:#A9B79F">Fractional CFO retainer<span class="sl">&nbsp;$2,100</span></span></div>
+<span class="tot num">$3,015</span></div>
+<div class="crow"><span style="font-weight:600">WorkPlus</span>
+<div class="track"><span class="seg" style="--i:2;width:41.5%;background:var(--ro);color:#FFFFFF">Everything<span class="sl">&nbsp;included</span></span></div>
+<span class="tot num" style="color:var(--ro)">$1,250</span></div>
+<div class="axis"><span></span><div class="ticks num"><span style="left:0.0%">$0</span><span style="left:33.2%">$1,000</span><span style="left:66.3%">$2,000</span><span style="left:99.5%">$3,000</span></div><span></span></div>
+<p class="mu" style="margin:24px 0 0;font-size:15px">Per month, at the midpoint of each range.</p>
+</div>
+<div class="res"><span class="bigr num">59% less</span><p class="ld" style="max-width:34ch;color:var(--ink)">About <b class="num">$21,000</b> a year stays in the company, to spend on people and product.</p></div>
+<p class="mu" style="margin:28px 0 0;font-size:13px;line-height:1.6;max-width:110ch">Dallas private suite, $815 to $1,015 a month (Deskpass, via Upflex, 2026). Light fractional CFO retainer, 8 to 10 hours a month, $1,400 to $2,800 (Future Proof, 2026). WorkPlus, $1,000 to $1,500. Across the full range the saving runs from 32% to 74%, depending on how much advisory you use.</p>
+</div>
+</section>
+
+<section id="office" class="sec tint">
+<div class="wrap">
+<div class="sh"><h2 class="h2">And a room of your own.</h2><p class="ld">Six private offices and a conference room in Dallas, part of the membership. Dallas is the first of ten WorkPlus locations planned across Texas.</p></div>
+<div class="spx">
+<div class="ph" style="aspect-ratio:2.2/1;min-height:380px;border-radius:28px"><img src="conference.jpg" alt="The WorkPlus conference room with a long table, chairs and a wall screen" style="object-position:50% 58%"></div>
+<div class="spc">
+<h3 style="margin:0;font-weight:500;font-size:clamp(26px,2.4vw,32px);line-height:1.1;letter-spacing:-.025em">Six private offices. One conference room.</h3>
+<ul style="list-style:none;margin:18px 0 0;padding:0;border-bottom:1px solid var(--ln)">
+<li class="inc"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex:0 0 18px;margin-top:3px"><circle cx="9" cy="9" r="9" style="fill:var(--sg)"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#1A1714" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span style="font-weight:500">Furnished.</span> <span class="mu">Desks and chairs in place.</span></span></li><li class="inc"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex:0 0 18px;margin-top:3px"><circle cx="9" cy="9" r="9" style="fill:var(--sg)"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#1A1714" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span style="font-weight:500">Internet, cleaning and utilities.</span> <span class="mu">Included.</span></span></li><li class="inc"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="flex:0 0 18px;margin-top:3px"><circle cx="9" cy="9" r="9" style="fill:var(--sg)"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#1A1714" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span style="font-weight:500">Larger rooms.</span> <span class="mu">At a best-in-market rate.</span></span></li>
+</ul>
+<p style="margin:12px 0 0"><a class="lk" href="#apply">Apply for a place <svg class="ar" width="15" height="11" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 7h15M9.5 1.5 15 7l-5.5 5.5" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></a></p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="apply" class="ondark" style="padding:clamp(48px,6vw,96px) 0">
+<div class="wrap">
+<div class="ap">
+<div style="flex:1 1 380px">
+<h2 style="margin:0;max-width:11ch;font-weight:500;font-size:clamp(42px,5.2vw,76px);line-height:1;letter-spacing:-.04em">Six places. Chosen carefully.</h2>
+<p style="margin:24px 0 0;max-width:42ch;font-size:clamp(18px,1.4vw,20px);line-height:1.5">We work closely with a small number of companies, so we say no more often than yes. If you are building something that should become an enterprise, tell us about it.</p>
+<p style="margin:28px 0 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.35);max-width:44ch;line-height:1.5">One application covers the board, the markets and the office. Or write to <a href="mailto:info@workplusnow.com" style="color:#FFFFFF;font-weight:500;text-underline-offset:5px;text-decoration-thickness:1px">info@workplusnow.com</a></p>
+</div>
+<form id="lead-form" style="flex:1 1 420px;display:flex;flex-wrap:wrap;gap:18px;padding:clamp(24px,3vw,36px);border-radius:22px;background:#FFFFFF;color:var(--ink);box-sizing:border-box">
+<h3 class="h3" style="flex:1 1 100%;font-size:clamp(24px,2.2vw,30px)">Apply for a place</h3>
+<div style="flex:1 1 200px"><label class="lb" for="e-name">Your name</label><input class="fi" id="e-name" name="name" type="text" autocomplete="name" required></div><div style="flex:1 1 200px"><label class="lb" for="e-company">Company</label><input class="fi" id="e-company" name="company" type="text" autocomplete="organization" required></div>
+<div style="flex:1 1 100%"><label class="lb" for="e-email">Email</label><input class="fi" id="e-email" name="email" type="email" autocomplete="email" required></div>
+<div style="flex:1 1 100%"><label class="lb" for="e-message">What does your company do, and what do you need next?</label><textarea class="fi" id="e-message" name="message" rows="4" style="resize:vertical"></textarea></div>
+<div class="cta" style="flex:1 1 100%;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center">
+<button class="btn bp" type="submit">Send the application <svg class="ar" width="15" height="11" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 7h15M9.5 1.5 15 7l-5.5 5.5" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></button>
+<span class="mu" style="font-size:14px">Opens a draft in your email app.</span>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="ft">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between;align-items:flex-start;padding-top:40px;padding-bottom:32px;border-top:1px solid var(--ln);font-size:16px">
+<div style="flex:1 1 280px"><p style="margin:0;display:flex;align-items:center;gap:7px"><span style="font-weight:600;font-size:21px;letter-spacing:.01em;line-height:1">WORK</span><svg width="21" height="21" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="6" style="fill:var(--ro)"/><path d="M15 8v14M8 15h14" stroke="#FFFFFF" stroke-width="3.2" fill="none"/></svg></p><p class="mu" style="margin:14px 0 0;max-width:34ch">A tech and AI hub in Dallas, Texas. <a class="ul" href="mailto:info@workplusnow.com" style="padding:6px 0">info@workplusnow.com</a></p></div>
+<nav aria-label="Footer" style="flex:1 1 420px;display:flex;flex-wrap:wrap;gap:0 28px;justify-content:flex-end"><a class="ul" href="#pieces">Why one place</a><a class="ul" href="#membership">The membership</a><a class="ul" href="#for">Who it is for</a><a class="ul" href="#board">The board</a><a class="ul" href="#markets">US and India</a><a class="ul" href="#year">The year</a><a class="ul" href="#cost">The cost</a><a class="ul" href="#office">The office</a><a class="ul" href="#apply">Apply</a></nav>
+</div>
+<div class="wrap" aria-hidden="true"><p class="wm">WORK<svg width="10" height="10" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="6" style="fill:var(--ro)"/><path d="M15 8v14M8 15h14" stroke="#FFFFFF" stroke-width="3.2" fill="none"/></svg></p></div>
+</footer>
+</div>
+<script>(function(){var d=document;var hd=d.querySelector('.hd');var sc=function(){if(hd){var y=window.scrollY||d.documentElement.scrollTop||0;hd.style.boxShadow=y>48?'0 10px 28px -22px rgba(26,23,20,.5)':'none';}};window.addEventListener('scroll',sc,{passive:true});sc();if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.documentElement.classList.add('js');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});},{threshold:0.2});var scan=function(){d.querySelectorAll('.mo').forEach(function(el){if(!el.__wp){el.__wp=1;io.observe(el);}});};scan();setTimeout(scan,500);setTimeout(scan,2000);})();</script>
+<script>document.getElementById("lead-form").addEventListener("submit",function(e){e.preventDefault();var f=e.target.elements,v=function(k){return (f[k]&&f[k].value||'').trim()};var b='Name: '+v('name')+'\nCompany: '+v('company')+'\nEmail: '+v('email')+'\n\n'+v('message');window.location.href='mailto:info@workplusnow.com?subject='+encodeURIComponent('Application from '+(v('company')||v('name')))+'&body='+encodeURIComponent(b);});document.querySelectorAll(".mmp a").forEach(function(a){a.addEventListener("click",function(e){var m=e.currentTarget.closest('details');if(m)m.removeAttribute('open');});});</script>
+</body>
+</html>
